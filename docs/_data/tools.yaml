@@ -288,10 +288,10 @@
   description: "\U0001F60E A list of awesome projects related to OpenAPI 3.0.x, curated by the community"
   language: JavaScript
   archived: false
-  stars: 709
+  stars: 708
   watch: 31
   forks: 80
-  updated: '2026-11-16T04:55:54Z'
+  updated: '2026-11-28T13:21:32Z'
   issues: 27
   license: BSD-3-Clause
   owner: APIs-guru
@@ -322,11 +322,11 @@
   description: "\U0001F310 Wikipedia for Web APIs. Directory of REST API definitions in OpenAPI 2.0/3.x format"
   language: Unknown
   archived: false
-  stars: 4614
+  stars: 4616
   watch: 102
-  forks: 768
-  updated: '2026-11-27T16:46:34Z'
-  issues: 3310
+  forks: 770
+  updated: '2026-11-30T03:51:49Z'
+  issues: 3372
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
   license: CC0-1.0
@@ -343,10 +343,10 @@
   v2: true
   v3: true
   archived: true
-  stars: 1054
+  stars: 1053
   watch: 2
   forks: 508
-  updated: '2026-11-19T20:09:54Z'
+  updated: '2026-11-28T13:22:34Z'
   issues: 368
   license: Apache-2.0
   owner: ApicurioArchive
@@ -404,7 +404,7 @@
   watch: 948
   updated: '2026-11-23T10:08:53Z'
   issues: 22
-  forks: 733
+  forks: 732
   license: MIT
   owner: Azure
   logo: 'https://avatars.githubusercontent.com/u/6844498?v=4'
@@ -454,9 +454,9 @@
   language: JavaScript
   category: '?'
   archived: false
-  stars: 139
+  stars: 138
   watch: 37
-  updated: '2026-10-13T18:55:56Z'
+  updated: '2026-11-30T19:05:54Z'
   issues: 29
   forks: 24
   license: MIT
@@ -490,10 +490,10 @@
   description: A model-based test case generator
   language: Java
   archived: false
-  stars: 240
+  stars: 239
   watch: 16
   forks: 56
-  updated: '2026-09-29T22:15:11Z'
+  updated: '2026-11-28T13:26:44Z'
   issues: 5
   owner: Cornutum
   logo: 'https://avatars.githubusercontent.com/u/11477145?v=4'
@@ -673,7 +673,7 @@
   watch: 80
   updated: '2026-11-27T23:06:42Z'
   issues: 33
-  forks: 312
+  forks: 313
   owner: Luracast
   logo: 'https://avatars.githubusercontent.com/u/236217?v=4'
   downloads: 0
