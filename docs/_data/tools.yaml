@@ -219,7 +219,7 @@
   archived: false
   stars: 377
   watch: 10
-  forks: 45
+  forks: 46
   updated: '2026-11-19T21:25:24Z'
   issues: 53
   owner: 42Crunch
@@ -234,10 +234,10 @@
   description: Swagger 2.0 and OpenAPI 3.0 command-line tool
   v2: true
   archived: true
-  stars: 513
+  stars: 514
   watch: 0
   forks: 66
-  updated: '2026-11-19T19:36:05Z'
+  updated: '2026-12-05T10:31:04Z'
   issues: 51
   license: MIT
   owner: APIDevTools
@@ -290,7 +290,7 @@
   archived: false
   stars: 708
   watch: 30
-  forks: 82
+  forks: 83
   updated: '2026-12-03T15:13:56Z'
   issues: 28
   license: BSD-3-Clause
@@ -322,11 +322,11 @@
   description: "\U0001F310 Wikipedia for Web APIs. Directory of REST API definitions in OpenAPI 2.0/3.x format"
   language: Unknown
   archived: false
-  stars: 4626
+  stars: 4630
   watch: 102
-  forks: 774
-  updated: '2026-12-05T03:14:40Z'
-  issues: 3494
+  forks: 776
+  updated: '2026-12-06T18:38:31Z'
+  issues: 3578
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
   license: CC0-1.0
@@ -404,7 +404,7 @@
   watch: 948
   updated: '2026-12-04T21:19:54Z'
   issues: 22
-  forks: 731
+  forks: 732
   license: MIT
   owner: Azure
   logo: 'https://avatars.githubusercontent.com/u/6844498?v=4'
@@ -669,9 +669,9 @@
   language: PHP
   category: '?'
   archived: false
-  stars: 1388
+  stars: 1389
   watch: 80
-  updated: '2026-11-27T23:06:42Z'
+  updated: '2026-12-07T21:53:02Z'
   issues: 33
   forks: 313
   owner: Luracast
