@@ -292,7 +292,7 @@
   watch: 30
   forks: 83
   updated: '2026-12-03T15:13:56Z'
-  issues: 28
+  issues: 29
   license: BSD-3-Clause
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
@@ -324,9 +324,9 @@
   archived: false
   stars: 4630
   watch: 102
-  forks: 776
+  forks: 777
   updated: '2026-12-06T18:38:31Z'
-  issues: 3578
+  issues: 3640
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
   license: CC0-1.0
@@ -345,7 +345,7 @@
   archived: true
   stars: 1053
   watch: 2
-  forks: 508
+  forks: 507
   updated: '2026-11-28T13:22:34Z'
   issues: 368
   license: Apache-2.0
