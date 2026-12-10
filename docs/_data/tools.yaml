@@ -322,11 +322,11 @@
   description: "\U0001F310 Wikipedia for Web APIs. Directory of REST API definitions in OpenAPI 2.0/3.x format"
   language: Unknown
   archived: false
-  stars: 4630
+  stars: 4631
   watch: 102
   forks: 777
-  updated: '2026-12-06T18:38:31Z'
-  issues: 3640
+  updated: '2026-12-09T16:17:22Z'
+  issues: 3674
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
   license: CC0-1.0
@@ -400,9 +400,9 @@
   language: TypeSpec
   category: '?'
   archived: false
-  stars: 4786
+  stars: 4785
   watch: 948
-  updated: '2026-12-04T21:19:54Z'
+  updated: '2026-12-09T14:49:44Z'
   issues: 22
   forks: 732
   license: MIT
@@ -706,10 +706,10 @@
   v2: true
   v3: true
   archived: false
-  stars: 747
+  stars: 748
   watch: 13
   forks: 121
-  updated: '2026-11-22T01:28:52Z'
+  updated: '2026-12-09T11:53:31Z'
   issues: 45
   license: BSD-3-Clause
   owner: Mermade
@@ -763,11 +763,11 @@
   v2: true
   v3: true
   archived: false
-  stars: 173
+  stars: 174
   watch: 3
-  forks: 34
-  updated: '2026-08-20T08:20:06Z'
-  issues: 9
+  forks: 33
+  updated: '2026-11-25T15:28:47Z'
+  issues: 10
   license: BSD-3-Clause
   owner: Mermade
   logo: 'https://avatars.githubusercontent.com/u/15950345?v=4'
@@ -783,10 +783,10 @@
   v2: true
   v3: true
   archived: false
-  stars: 1492
+  stars: 1493
   watch: 41
-  forks: 170
-  updated: '2026-08-09T13:50:05Z'
+  forks: 171
+  updated: '2026-12-03T10:28:43Z'
   issues: 17
   license: MIT
   owner: Mermade
@@ -1053,11 +1053,11 @@
   language: Java
   category: '?'
   archived: false
-  stars: 15
-  watch: 10
-  updated: '2024-10-24T02:22:11Z'
+  stars: 16
+  watch: 9
+  updated: '2026-09-30T09:19:58Z'
   issues: 0
-  forks: 9
+  forks: 11
   license: MIT
   owner: ROAMSYS
   logo: 'https://avatars.githubusercontent.com/u/411640?v=4'
@@ -1127,10 +1127,10 @@
   v2: true
   v3: true
   archived: false
-  stars: 121
+  stars: 120
   watch: 15
   forks: 13
-  updated: '2026-04-22T14:45:16Z'
+  updated: '2026-10-01T13:33:01Z'
   issues: 141
   owner: RepreZen
   logo: 'https://avatars.githubusercontent.com/u/15205934?v=4'
@@ -1161,9 +1161,9 @@
   language: Java
   category: '?'
   archived: false
-  stars: 176
-  watch: 7
-  updated: '2026-03-26T02:04:09Z'
+  stars: 175
+  watch: 6
+  updated: '2026-10-06T13:32:56Z'
   issues: 14
   forks: 44
   license: Apache-2.0
@@ -1195,10 +1195,10 @@
   description: Unofficial N26 Bank API documentation
   language: Unknown
   archived: false
-  stars: 46
-  watch: 6
+  stars: 51
+  watch: 5
   forks: 3
-  updated: '2023-07-05T20:49:59Z'
+  updated: '2026-04-26T21:34:22Z'
   issues: 0
   license: MIT
   owner: Rots
@@ -1250,11 +1250,11 @@
   language: 'C#'
   category: '?'
   archived: false
-  stars: 5341
-  watch: 496
-  updated: '2024-04-11T02:47:04Z'
+  stars: 5499
+  watch: 465
+  updated: '2026-12-08T21:46:05Z'
   issues: 35
-  forks: 1614
+  forks: 1592
   license: ''
   owner: ServiceStack
   logo: 'https://avatars.githubusercontent.com/u/605728?v=4'
@@ -1658,12 +1658,12 @@
   documentation: 'http://dredd.rtfd.org/'
   v2: true
   v3: true
-  archived: false
-  stars: 4192
-  watch: 75
-  forks: 279
-  updated: '2024-10-28T15:09:18Z'
-  issues: 259
+  archived: true
+  stars: 4206
+  watch: 1
+  forks: 275
+  updated: '2026-12-04T08:10:34Z'
+  issues: 260
   license: MIT
   owner: apiaryio
   logo: 'https://avatars.githubusercontent.com/u/765943?v=4'
@@ -1979,14 +1979,14 @@
   v3: true
   category: unclassified
   name: express-openapi-validator
-  description: "\U0001F98B Auto-validates api requests, responses, and securities using ExpressJS and an OpenAPI 3.x specification"
+  description: "\U0001F98B Auto-validates api requests, responses, and securities using ExpressJS and an OpenAPI 3.1.x or 3.0.x specification"
   language: TypeScript
   archived: false
-  stars: 919
-  watch: 19
-  forks: 211
-  updated: '2024-11-14T04:03:48Z'
-  issues: 168
+  stars: 1005
+  watch: 15
+  forks: 241
+  updated: '2026-12-08T06:59:37Z'
+  issues: 272
   owner: cdimascio
   logo: 'https://avatars.githubusercontent.com/u/4706618?v=4'
   license: MIT
@@ -2375,19 +2375,19 @@
   category: documentation
   demo: 'https://koumoul.com/openapi-viewer/'
   github: 'https://github.com/data-fair/openapi-viewer'
-  language: JavaScript
+  language: Vue
   description: Browse and test a REST API described with the OpenAPI 3.0 Specification
   v3: true
   archived: false
-  stars: 91
-  watch: 8
-  forks: 9
-  updated: '2023-07-30T10:05:02Z'
-  issues: 20
-  license: AGPL-3.0
+  stars: 93
+  watch: 7
+  forks: 12
+  updated: '2026-11-28T14:18:47Z'
+  issues: 4
+  license: MIT
   owner: data-fair
   logo: 'https://avatars.githubusercontent.com/u/83776320?v=4'
-  downloads: 1714
+  downloads: 0
   downloadStr: 1.71K
   uuid: 2c5e57ac-9a70-4336-816d-5e6c7a96f3e1
 - github: 'https://github.com/data-studio/data-studio'
@@ -2432,7 +2432,7 @@
   language: Go
   archived: false
   stars: 3
-  watch: 3
+  watch: 2
   forks: 0
   updated: '2019-06-11T20:40:03Z'
   issues: 1
@@ -2484,9 +2484,9 @@
   archived: false
   stars: 39
   watch: 4
-  forks: 4
-  updated: '2026-07-25T19:45:15Z'
-  issues: 9
+  forks: 5
+  updated: '2026-10-23T15:37:59Z'
+  issues: 7
   owner: dolmen-go
   logo: 'https://avatars.githubusercontent.com/u/22580372?v=4'
   license: Apache-2.0
@@ -2536,11 +2536,11 @@
   language: Ruby
   category: '?'
   archived: false
-  stars: 68
+  stars: 83
   watch: 2
-  updated: '2021-05-28T11:42:24Z'
-  issues: 12
-  forks: 15
+  updated: '2026-02-10T15:27:25Z'
+  issues: 13
+  forks: 22
   license: MIT
   owner: drewish
   logo: 'https://avatars.githubusercontent.com/u/68750?v=4'
@@ -2624,11 +2624,11 @@
   description: Convert class-validator-decorated classes into JSON schema
   language: TypeScript
   archived: false
-  stars: 237
+  stars: 242
   watch: 5
   forks: 37
-  updated: '2025-11-06T10:15:39Z'
-  issues: 29
+  updated: '2026-09-21T06:29:06Z'
+  issues: 32
   license: MIT
   owner: epiphone
   logo: 'https://avatars.githubusercontent.com/u/1923531?v=4'
@@ -2821,12 +2821,12 @@
   v2: true
   language: Ruby
   category: '?'
-  archived: false
-  stars: 620
-  watch: 18
-  updated: '2025-08-16T12:39:34Z'
-  issues: 35
-  forks: 97
+  archived: true
+  stars: 622
+  watch: 16
+  updated: '2026-08-23T04:38:02Z'
+  issues: 0
+  forks: 96
   license: MIT
   owner: fotinakis
   logo: 'https://avatars.githubusercontent.com/u/75300?v=4'
@@ -2893,7 +2893,7 @@
   archived: false
   stars: 65
   watch: 9
-  forks: 4
+  forks: 5
   updated: '2025-02-18T13:30:07Z'
   issues: 5
   owner: fsprojects
@@ -2907,11 +2907,11 @@
   description: 'F# generative Type Provider for Swagger'
   language: 'F#'
   archived: false
-  stars: 266
-  watch: 10
-  forks: 58
-  updated: '2025-09-28T18:55:26Z'
-  issues: 37
+  stars: 278
+  watch: 8
+  forks: 60
+  updated: '2026-11-08T22:17:06Z'
+  issues: 5
   owner: fsprojects
   logo: 'https://avatars.githubusercontent.com/u/6001315?v=4'
   license: Unlicense
@@ -3080,11 +3080,11 @@
     code generation and other API support tasks.
   v3: true
   archived: false
-  stars: 2222
-  watch: 36
-  forks: 270
-  updated: '2025-10-04T17:42:54Z'
-  issues: 102
+  stars: 2311
+  watch: 31
+  forks: 279
+  updated: '2026-12-10T02:02:36Z'
+  issues: 122
   license: Apache-2.0
   owner: google
   logo: 'https://avatars.githubusercontent.com/u/1342004?v=4'
@@ -3187,10 +3187,10 @@
   description: "\U0001F916 API documentation for Kitsu"
   language: YAML
   archived: false
-  stars: 110
-  watch: 12
-  forks: 190
-  updated: '2024-11-13T08:03:25Z'
+  stars: 120
+  watch: 10
+  forks: 209
+  updated: '2026-12-06T09:20:43Z'
   issues: 5
   owner: hummingbird-me
   logo: 'https://avatars.githubusercontent.com/u/7648832?v=4'
@@ -3237,10 +3237,10 @@
   description: Intellij Plugin for openapi-generator
   language: Kotlin
   archived: false
-  stars: 78
+  stars: 77
   watch: 4
   forks: 10
-  updated: '2025-08-15T07:38:32Z'
+  updated: '2026-06-04T12:23:08Z'
   issues: 22
   owner: jimschubert
   logo: 'https://avatars.githubusercontent.com/u/109659?v=4'
@@ -3356,9 +3356,9 @@
   category: '?'
   archived: false
   stars: 10
-  watch: 185
-  updated: '2023-06-13T13:08:32Z'
-  issues: 3
+  watch: 179
+  updated: '2026-03-18T18:35:10Z'
+  issues: 4
   forks: 1
   owner: kenshoo
   logo: 'https://avatars.githubusercontent.com/u/1202966?v=4'
@@ -3406,7 +3406,7 @@
   language: Java
   archived: true
   stars: 3
-  watch: 15
+  watch: 0
   forks: 4
   updated: '2023-01-28T08:54:54Z'
   issues: 3
@@ -3422,11 +3422,11 @@
   language: JavaScript
   category: '?'
   archived: false
-  stars: 839
-  watch: 12
-  updated: '2023-09-12T01:26:10Z'
-  issues: 120
-  forks: 231
+  stars: 918
+  watch: 11
+  updated: '2026-12-06T09:34:59Z'
+  issues: 153
+  forks: 239
   license: MIT
   owner: kogosoftwarellc
   logo: 'https://avatars.githubusercontent.com/u/15419153?v=4'
@@ -3591,11 +3591,11 @@
   language: JavaScript
   v2: true
   v3_progress_link: 'https://github.com/JonathanMontane/API-Flow/pull/4'
-  archived: false
-  stars: 186
-  watch: 13
-  forks: 22
-  updated: '2021-05-31T03:28:58Z'
+  archived: true
+  stars: 192
+  watch: 0
+  forks: 17
+  updated: '2026-10-23T18:16:21Z'
   issues: 26
   license: MIT
   owner: luckymarmot
@@ -3610,10 +3610,10 @@
   description: Simple mock server for Swagger (Open API v3) specification
   language: TypeScript
   archived: false
-  stars: 9
-  watch: 4
+  stars: 10
+  watch: 3
   forks: 1
-  updated: '2019-03-26T15:20:26Z'
+  updated: '2025-02-06T06:02:48Z'
   issues: 7
   owner: m3-moretv
   logo: 'https://avatars.githubusercontent.com/u/45791851?v=4'
@@ -3800,9 +3800,9 @@
   language: Clojure
   category: '?'
   archived: false
-  stars: 375
-  watch: 22
-  updated: '2026-06-05T05:36:50Z'
+  stars: 377
+  watch: 21
+  updated: '2026-11-26T17:52:45Z'
   issues: 13
   forks: 83
   owner: metosin
@@ -4054,11 +4054,11 @@
   description: OpenAPI mock server with random data generation
   language: Go
   archived: false
-  stars: 529
+  stars: 530
   watch: 8
   forks: 57
-  updated: '2026-08-08T12:48:23Z'
-  issues: 22
+  updated: '2026-11-30T15:51:44Z'
+  issues: 23
   owner: muonsoft
   logo: 'https://avatars.githubusercontent.com/u/32521718?v=4'
   license: MIT
@@ -4530,11 +4530,11 @@
   language: Ruby
   category: '?'
   archived: false
-  stars: 2201
-  watch: 28
-  updated: '2026-09-04T03:32:36Z'
-  issues: 26
-  forks: 454
+  stars: 2200
+  watch: 27
+  updated: '2026-12-02T15:31:58Z'
+  issues: 31
+  forks: 453
   owner: rswag
   logo: 'https://avatars.githubusercontent.com/u/55741034?v=4'
   downloads: 0
@@ -4989,11 +4989,11 @@
   description: Catch API bugs before your users do
   language: Python
   archived: false
-  stars: 3813
+  stars: 3878
   watch: 19
-  forks: 239
-  updated: '2026-11-24T20:04:52Z'
-  issues: 15
+  forks: 247
+  updated: '2026-12-10T00:20:43Z'
+  issues: 3
   owner: schemathesis
   logo: 'https://avatars.githubusercontent.com/u/70383271?v=4'
   license: MIT
@@ -5569,17 +5569,14 @@
   v3: true
   category: unclassified
   name: http-router
-  description: >-
-    :tada: Release 2.0 is released! Very fast HTTP router for PHP 7.1+ based on
-    PSR-7 and PSR-15 with support for annotations/attributes and OpenAPI
-    (Swagger) Specification
+  description: A powerful solution as the foundation of your project.
   language: PHP
   archived: false
-  stars: 159
+  stars: 165
   watch: 4
   forks: 10
-  updated: '2024-03-28T22:45:27Z'
-  issues: 12
+  updated: '2026-11-26T23:16:03Z'
+  issues: 8
   owner: sunrise-php
   logo: 'https://avatars.githubusercontent.com/u/41580063?v=4'
   license: MIT
@@ -5728,11 +5725,11 @@
   language: JavaScript
   category: '?'
   archived: false
-  stars: 25473
-  watch: 648
-  updated: '2024-04-12T19:47:02Z'
-  issues: 1121
-  forks: 8804
+  stars: 29109
+  watch: 614
+  updated: '2026-12-10T10:45:41Z'
+  issues: 1176
+  forks: 9242
   license: Apache-2.0
   owner: swagger-api
   logo: 'https://avatars.githubusercontent.com/u/7658037?v=4'
@@ -5871,11 +5868,11 @@
   description: Sane and flexible OpenAPI 3 schema generation for Django REST framework.
   language: Python
   archived: false
-  stars: 2102
-  watch: 13
-  forks: 243
-  updated: '2024-04-12T17:21:37Z'
-  issues: 98
+  stars: 2875
+  watch: 9
+  forks: 354
+  updated: '2026-12-08T17:08:24Z'
+  issues: 238
   owner: tfranzel
   logo: 'https://avatars.githubusercontent.com/u/13507857?v=4'
   license: BSD-3-Clause
@@ -6018,9 +6015,9 @@
   language: Java
   category: '?'
   archived: false
-  stars: 54
-  watch: 11
-  updated: '2024-03-31T14:16:39Z'
+  stars: 55
+  watch: 9
+  updated: '2026-05-28T02:47:22Z'
   issues: 1
   forks: 13
   license: BSD-2-Clause
