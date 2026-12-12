@@ -236,7 +236,7 @@
   archived: true
   stars: 514
   watch: 0
-  forks: 66
+  forks: 65
   updated: '2026-12-05T10:31:04Z'
   issues: 51
   license: MIT
@@ -322,11 +322,11 @@
   description: "\U0001F310 Wikipedia for Web APIs. Directory of REST API definitions in OpenAPI 2.0/3.x format"
   language: Unknown
   archived: false
-  stars: 4633
-  watch: 102
+  stars: 4637
+  watch: 101
   forks: 778
-  updated: '2026-12-11T09:21:03Z'
-  issues: 3706
+  updated: '2026-12-12T11:55:27Z'
+  issues: 3743
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
   license: CC0-1.0
@@ -400,9 +400,9 @@
   language: TypeSpec
   category: '?'
   archived: false
-  stars: 4784
+  stars: 4785
   watch: 948
-  updated: '2026-12-11T02:46:56Z'
+  updated: '2026-12-11T15:15:21Z'
   issues: 22
   forks: 732
   license: MIT
@@ -454,9 +454,9 @@
   language: JavaScript
   category: '?'
   archived: false
-  stars: 138
+  stars: 137
   watch: 37
-  updated: '2026-11-30T19:05:54Z'
+  updated: '2026-12-12T01:40:32Z'
   issues: 29
   forks: 24
   license: MIT
@@ -669,11 +669,11 @@
   language: PHP
   category: '?'
   archived: false
-  stars: 1389
+  stars: 1390
   watch: 80
-  updated: '2026-12-07T21:53:02Z'
+  updated: '2026-12-12T06:01:48Z'
   issues: 33
-  forks: 313
+  forks: 312
   owner: Luracast
   logo: 'https://avatars.githubusercontent.com/u/236217?v=4'
   downloads: 0
@@ -706,10 +706,10 @@
   v2: true
   v3: true
   archived: false
-  stars: 748
+  stars: 747
   watch: 13
   forks: 121
-  updated: '2026-12-09T11:53:31Z'
+  updated: '2026-12-11T15:50:18Z'
   issues: 45
   license: BSD-3-Clause
   owner: Mermade
@@ -785,7 +785,7 @@
   archived: false
   stars: 1493
   watch: 41
-  forks: 171
+  forks: 172
   updated: '2026-12-03T10:28:43Z'
   issues: 17
   license: MIT
@@ -840,7 +840,7 @@
   archived: false
   stars: 28
   watch: 4
-  forks: 17
+  forks: 16
   updated: '2026-05-11T21:22:28Z'
   issues: 0
   owner: Mermade
@@ -952,9 +952,9 @@
   archived: false
   stars: 26903
   watch: 216
-  forks: 7806
-  updated: '2026-12-11T06:36:02Z'
-  issues: 5921
+  forks: 7804
+  updated: '2026-12-12T10:39:25Z'
+  issues: 5922
   license: Apache-2.0
   owner: OpenAPITools
   logo: 'https://avatars.githubusercontent.com/u/37325267?v=4'
@@ -1107,11 +1107,11 @@
   description: "\U0001F4D8  OpenAPI/Swagger-generated API Reference Documentation"
   language: TypeScript
   archived: false
-  stars: 26059
+  stars: 26062
   watch: 294
-  forks: 2415
-  updated: '2026-12-11T12:03:39Z'
-  issues: 236
+  forks: 2416
+  updated: '2026-12-11T15:14:32Z'
+  issues: 232
   owner: Redocly
   logo: 'https://avatars.githubusercontent.com/u/32099856?v=4'
   license: MIT
@@ -1144,10 +1144,10 @@
   description: 'High-performance Parser, Validator, and Java Object Model for OpenAPI 3.x'
   v3: true
   archived: false
-  stars: 138
+  stars: 137
   watch: 8
   forks: 30
-  updated: '2026-12-11T04:40:54Z'
+  updated: '2026-12-12T05:02:51Z'
   issues: 68
   logo: 'https://avatars.githubusercontent.com/u/15205934?v=4'
   downloads: 0
@@ -1181,7 +1181,7 @@
   archived: false
   stars: 262
   watch: 6
-  forks: 52
+  forks: 51
   updated: '2026-10-23T22:50:47Z'
   issues: 21
   owner: RonnyPfannschmidt
@@ -1254,7 +1254,7 @@
   watch: 465
   updated: '2026-12-08T21:46:05Z'
   issues: 35
-  forks: 1592
+  forks: 1591
   license: ''
   owner: ServiceStack
   logo: 'https://avatars.githubusercontent.com/u/605728?v=4'
