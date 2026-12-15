@@ -237,7 +237,7 @@
   stars: 514
   watch: 0
   forks: 65
-  updated: '2026-12-05T10:31:04Z'
+  updated: '2026-12-14T13:00:03Z'
   issues: 51
   license: MIT
   owner: APIDevTools
@@ -272,8 +272,8 @@
   archived: false
   stars: 1210
   watch: 19
-  updated: '2026-11-21T06:42:58Z'
-  issues: 64
+  updated: '2026-12-14T12:59:55Z'
+  issues: 65
   forks: 170
   license: MIT
   owner: APIDevTools
@@ -290,9 +290,9 @@
   archived: false
   stars: 708
   watch: 30
-  forks: 83
+  forks: 85
   updated: '2026-12-03T15:13:56Z'
-  issues: 28
+  issues: 29
   license: BSD-3-Clause
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
@@ -322,11 +322,11 @@
   description: "\U0001F310 Wikipedia for Web APIs. Directory of REST API definitions in OpenAPI 2.0/3.x format"
   language: Unknown
   archived: false
-  stars: 4637
+  stars: 4639
   watch: 101
-  forks: 778
-  updated: '2026-12-12T11:55:27Z'
-  issues: 3743
+  forks: 780
+  updated: '2026-12-15T13:17:39Z'
+  issues: 3846
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
   license: CC0-1.0
@@ -400,11 +400,11 @@
   language: TypeSpec
   category: '?'
   archived: false
-  stars: 4785
+  stars: 4784
   watch: 948
-  updated: '2026-12-11T15:15:21Z'
+  updated: '2026-12-14T12:59:59Z'
   issues: 22
-  forks: 732
+  forks: 731
   license: MIT
   owner: Azure
   logo: 'https://avatars.githubusercontent.com/u/6844498?v=4'
@@ -419,10 +419,10 @@
   description: Swagger OpenAPI 3.x generator
   language: JavaScript
   archived: false
-  stars: 224
+  stars: 225
   watch: 3
   forks: 31
-  updated: '2026-01-22T20:03:25Z'
+  updated: '2026-12-15T07:35:14Z'
   issues: 49
   owner: BRIKEV
   logo: 'https://avatars.githubusercontent.com/u/59850028?v=4'
@@ -493,7 +493,7 @@
   stars: 239
   watch: 16
   forks: 56
-  updated: '2026-11-28T13:26:44Z'
+  updated: '2026-12-14T13:00:00Z'
   issues: 5
   owner: Cornutum
   logo: 'https://avatars.githubusercontent.com/u/11477145?v=4'
@@ -671,7 +671,7 @@
   archived: false
   stars: 1390
   watch: 80
-  updated: '2026-12-12T06:01:48Z'
+  updated: '2026-12-13T13:00:34Z'
   issues: 33
   forks: 312
   owner: Luracast
@@ -689,7 +689,7 @@
   archived: false
   stars: 137
   watch: 7
-  updated: '2026-10-09T15:03:58Z'
+  updated: '2026-12-14T13:00:01Z'
   issues: 7
   forks: 27
   license: ''
@@ -709,7 +709,7 @@
   stars: 747
   watch: 13
   forks: 121
-  updated: '2026-12-11T15:50:18Z'
+  updated: '2026-12-14T13:00:25Z'
   issues: 45
   license: BSD-3-Clause
   owner: Mermade
@@ -783,10 +783,10 @@
   v2: true
   v3: true
   archived: false
-  stars: 1493
+  stars: 1492
   watch: 41
   forks: 172
-  updated: '2026-12-03T10:28:43Z'
+  updated: '2026-12-14T07:54:25Z'
   issues: 17
   license: MIT
   owner: Mermade
@@ -876,10 +876,10 @@
   v2: true
   v3: true
   archived: false
-  stars: 1579
+  stars: 1580
   watch: 16
   forks: 313
-  updated: '2026-11-30T09:16:01Z'
+  updated: '2026-12-15T02:53:37Z'
   issues: 89
   license: MIT
   owner: Mermade
@@ -950,11 +950,11 @@
     given an OpenAPI Spec (v2, v3)
   language: Java
   archived: false
-  stars: 26903
-  watch: 216
-  forks: 7804
-  updated: '2026-12-12T10:39:25Z'
-  issues: 5922
+  stars: 26904
+  watch: 215
+  forks: 7813
+  updated: '2026-12-15T11:58:48Z'
+  issues: 5912
   license: Apache-2.0
   owner: OpenAPITools
   logo: 'https://avatars.githubusercontent.com/u/37325267?v=4'
@@ -967,10 +967,10 @@
   description: 'A node package wrapper for https://github.com/OpenAPITools/openapi-generator'
   language: TypeScript
   archived: false
-  stars: 1996
+  stars: 1997
   watch: 17
   forks: 212
-  updated: '2026-12-11T07:08:07Z'
+  updated: '2026-12-15T03:04:37Z'
   issues: 70
   owner: OpenAPITools
   logo: 'https://avatars.githubusercontent.com/u/37325267?v=4'
@@ -986,7 +986,7 @@
   archived: false
   stars: 54
   watch: 5
-  forks: 52
+  forks: 53
   updated: '2026-12-05T00:58:07Z'
   issues: 6
   license: Apache-2.0
@@ -1107,11 +1107,11 @@
   description: "\U0001F4D8  OpenAPI/Swagger-generated API Reference Documentation"
   language: TypeScript
   archived: false
-  stars: 26062
-  watch: 294
-  forks: 2416
-  updated: '2026-12-11T15:14:32Z'
-  issues: 232
+  stars: 26065
+  watch: 293
+  forks: 2413
+  updated: '2026-12-15T15:29:26Z'
+  issues: 74
   owner: Redocly
   logo: 'https://avatars.githubusercontent.com/u/32099856?v=4'
   license: MIT
@@ -1183,7 +1183,7 @@
   watch: 6
   forks: 51
   updated: '2026-10-23T22:50:47Z'
-  issues: 21
+  issues: 18
   owner: RonnyPfannschmidt
   logo: 'https://avatars.githubusercontent.com/u/156838?v=4'
   license: ''
