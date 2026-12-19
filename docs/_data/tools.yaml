@@ -288,10 +288,10 @@
   description: "\U0001F60E A list of awesome projects related to OpenAPI 3.0.x, curated by the community"
   language: JavaScript
   archived: false
-  stars: 708
+  stars: 709
   watch: 30
   forks: 86
-  updated: '2026-12-03T15:13:56Z'
+  updated: '2026-12-18T23:16:58Z'
   issues: 29
   license: BSD-3-Clause
   owner: APIs-guru
@@ -325,8 +325,8 @@
   stars: 4639
   watch: 101
   forks: 782
-  updated: '2026-12-17T02:44:58Z'
-  issues: 3927
+  updated: '2026-12-18T20:29:30Z'
+  issues: 3950
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
   license: CC0-1.0
@@ -404,7 +404,7 @@
   watch: 948
   updated: '2026-12-14T12:59:59Z'
   issues: 22
-  forks: 731
+  forks: 732
   license: MIT
   owner: Azure
   logo: 'https://avatars.githubusercontent.com/u/6844498?v=4'
@@ -950,11 +950,11 @@
     given an OpenAPI Spec (v2, v3)
   language: Java
   archived: false
-  stars: 26916
+  stars: 26919
   watch: 215
-  forks: 7810
-  updated: '2026-12-18T01:05:22Z'
-  issues: 5908
+  forks: 7818
+  updated: '2026-12-18T19:56:18Z'
+  issues: 5882
   license: Apache-2.0
   owner: OpenAPITools
   logo: 'https://avatars.githubusercontent.com/u/37325267?v=4'
@@ -1107,11 +1107,11 @@
   description: "\U0001F4D8  OpenAPI/Swagger-generated API Reference Documentation"
   language: TypeScript
   archived: false
-  stars: 26065
+  stars: 26066
   watch: 293
   forks: 2413
-  updated: '2026-12-17T16:30:13Z'
-  issues: 66
+  updated: '2026-12-19T02:26:10Z'
+  issues: 64
   owner: Redocly
   logo: 'https://avatars.githubusercontent.com/u/32099856?v=4'
   license: MIT
