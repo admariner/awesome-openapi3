@@ -234,10 +234,10 @@
   description: Swagger 2.0 and OpenAPI 3.0 command-line tool
   v2: true
   archived: true
-  stars: 514
+  stars: 513
   watch: 0
   forks: 65
-  updated: '2026-12-14T13:00:03Z'
+  updated: '2026-12-21T17:12:25Z'
   issues: 51
   license: MIT
   owner: APIDevTools
@@ -290,7 +290,7 @@
   archived: false
   stars: 709
   watch: 30
-  forks: 86
+  forks: 82
   updated: '2026-12-18T23:16:58Z'
   issues: 29
   license: BSD-3-Clause
@@ -322,11 +322,11 @@
   description: "\U0001F310 Wikipedia for Web APIs. Directory of REST API definitions in OpenAPI 2.0/3.x format"
   language: Unknown
   archived: false
-  stars: 4639
+  stars: 4642
   watch: 101
   forks: 782
-  updated: '2026-12-18T20:29:30Z'
-  issues: 3950
+  updated: '2026-12-21T19:29:21Z'
+  issues: 4044
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
   license: CC0-1.0
@@ -403,7 +403,7 @@
   stars: 4784
   watch: 948
   updated: '2026-12-14T12:59:59Z'
-  issues: 22
+  issues: 25
   forks: 732
   license: MIT
   owner: Azure
@@ -669,9 +669,9 @@
   language: PHP
   category: '?'
   archived: false
-  stars: 1389
+  stars: 1387
   watch: 80
-  updated: '2026-12-17T01:03:10Z'
+  updated: '2026-12-21T17:39:40Z'
   issues: 32
   forks: 311
   owner: Luracast
@@ -783,10 +783,10 @@
   v2: true
   v3: true
   archived: false
-  stars: 1490
+  stars: 1489
   watch: 41
   forks: 172
-  updated: '2026-12-17T00:45:28Z'
+  updated: '2026-12-21T20:09:25Z'
   issues: 17
   license: MIT
   owner: Mermade
@@ -931,11 +931,11 @@
   description: Utility for comparing two OpenAPI specifications.
   language: Java
   archived: false
-  stars: 1104
+  stars: 1105
   watch: 19
   forks: 191
-  updated: '2026-12-04T15:50:59Z'
-  issues: 113
+  updated: '2026-12-21T17:02:13Z'
+  issues: 54
   owner: OpenAPITools
   logo: 'https://avatars.githubusercontent.com/u/37325267?v=4'
   license: Apache-2.0
@@ -950,11 +950,11 @@
     given an OpenAPI Spec (v2, v3)
   language: Java
   archived: false
-  stars: 26919
-  watch: 215
-  forks: 7818
-  updated: '2026-12-18T19:56:18Z'
-  issues: 5882
+  stars: 26925
+  watch: 214
+  forks: 7814
+  updated: '2026-12-21T20:19:01Z'
+  issues: 5870
   license: Apache-2.0
   owner: OpenAPITools
   logo: 'https://avatars.githubusercontent.com/u/37325267?v=4'
@@ -1107,11 +1107,11 @@
   description: "\U0001F4D8  OpenAPI/Swagger-generated API Reference Documentation"
   language: TypeScript
   archived: false
-  stars: 26066
+  stars: 26073
   watch: 293
-  forks: 2413
-  updated: '2026-12-19T02:26:10Z'
-  issues: 64
+  forks: 2412
+  updated: '2026-12-21T23:58:59Z'
+  issues: 53
   owner: Redocly
   logo: 'https://avatars.githubusercontent.com/u/32099856?v=4'
   license: MIT
@@ -1144,10 +1144,10 @@
   description: 'High-performance Parser, Validator, and Java Object Model for OpenAPI 3.x'
   v3: true
   archived: false
-  stars: 137
+  stars: 136
   watch: 8
   forks: 30
-  updated: '2026-12-12T05:02:51Z'
+  updated: '2026-12-21T17:29:09Z'
   issues: 68
   logo: 'https://avatars.githubusercontent.com/u/15205934?v=4'
   downloads: 0
@@ -1183,7 +1183,7 @@
   watch: 6
   forks: 51
   updated: '2026-10-23T22:50:47Z'
-  issues: 18
+  issues: 19
   owner: RonnyPfannschmidt
   logo: 'https://avatars.githubusercontent.com/u/156838?v=4'
   license: ''
@@ -1254,7 +1254,7 @@
   watch: 465
   updated: '2026-12-16T06:09:40Z'
   issues: 35
-  forks: 1593
+  forks: 1594
   license: ''
   owner: ServiceStack
   logo: 'https://avatars.githubusercontent.com/u/605728?v=4'
