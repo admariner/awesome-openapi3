@@ -217,10 +217,10 @@
   v3: true
   github: 'https://github.com/42Crunch/vscode-openapi'
   archived: false
-  stars: 377
+  stars: 378
   watch: 10
   forks: 45
-  updated: '2026-11-19T21:25:24Z'
+  updated: '2026-12-23T01:29:22Z'
   issues: 53
   owner: 42Crunch
   logo: 'https://avatars.githubusercontent.com/u/25365245?v=4'
@@ -290,9 +290,9 @@
   archived: false
   stars: 708
   watch: 30
-  forks: 82
+  forks: 83
   updated: '2026-12-22T15:02:25Z'
-  issues: 29
+  issues: 30
   license: BSD-3-Clause
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
@@ -325,8 +325,8 @@
   stars: 4643
   watch: 101
   forks: 782
-  updated: '2026-12-22T21:14:17Z'
-  issues: 4074
+  updated: '2026-12-23T21:35:42Z'
+  issues: 4099
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
   license: CC0-1.0
@@ -706,10 +706,10 @@
   v2: true
   v3: true
   archived: false
-  stars: 747
+  stars: 746
   watch: 13
   forks: 121
-  updated: '2026-12-14T13:00:25Z'
+  updated: '2026-12-23T22:27:09Z'
   issues: 45
   license: BSD-3-Clause
   owner: Mermade
@@ -935,7 +935,7 @@
   watch: 19
   forks: 191
   updated: '2026-12-21T17:02:13Z'
-  issues: 55
+  issues: 56
   owner: OpenAPITools
   logo: 'https://avatars.githubusercontent.com/u/37325267?v=4'
   license: Apache-2.0
@@ -950,11 +950,11 @@
     given an OpenAPI Spec (v2, v3)
   language: Java
   archived: false
-  stars: 26926
+  stars: 26929
   watch: 214
-  forks: 7818
-  updated: '2026-12-22T21:03:01Z'
-  issues: 5746
+  forks: 7823
+  updated: '2026-12-23T23:15:21Z'
+  issues: 5472
   license: Apache-2.0
   owner: OpenAPITools
   logo: 'https://avatars.githubusercontent.com/u/37325267?v=4'
@@ -1107,10 +1107,10 @@
   description: "\U0001F4D8  OpenAPI/Swagger-generated API Reference Documentation"
   language: TypeScript
   archived: false
-  stars: 26074
+  stars: 26077
   watch: 293
   forks: 2412
-  updated: '2026-12-22T18:03:27Z'
+  updated: '2026-12-23T17:53:10Z'
   issues: 52
   owner: Redocly
   logo: 'https://avatars.githubusercontent.com/u/32099856?v=4'
@@ -1254,7 +1254,7 @@
   watch: 465
   updated: '2026-12-16T06:09:40Z'
   issues: 35
-  forks: 1595
+  forks: 1594
   license: ''
   owner: ServiceStack
   logo: 'https://avatars.githubusercontent.com/u/605728?v=4'
