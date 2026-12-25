@@ -289,10 +289,10 @@
   language: JavaScript
   archived: false
   stars: 708
-  watch: 30
-  forks: 83
-  updated: '2026-12-22T15:02:25Z'
-  issues: 30
+  watch: 29
+  forks: 84
+  updated: '2026-12-24T10:02:36Z'
+  issues: 31
   license: BSD-3-Clause
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
@@ -323,10 +323,10 @@
   language: Unknown
   archived: false
   stars: 4643
-  watch: 101
-  forks: 782
-  updated: '2026-12-23T21:35:42Z'
-  issues: 4099
+  watch: 100
+  forks: 783
+  updated: '2026-12-24T06:33:17Z'
+  issues: 4131
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
   license: CC0-1.0
@@ -345,7 +345,7 @@
   archived: true
   stars: 1052
   watch: 2
-  forks: 507
+  forks: 506
   updated: '2026-12-16T23:26:11Z'
   issues: 368
   license: Apache-2.0
@@ -404,7 +404,7 @@
   watch: 948
   updated: '2026-12-14T12:59:59Z'
   issues: 23
-  forks: 731
+  forks: 730
   license: MIT
   owner: Azure
   logo: 'https://avatars.githubusercontent.com/u/6844498?v=4'
@@ -783,10 +783,10 @@
   v2: true
   v3: true
   archived: false
-  stars: 1489
+  stars: 1490
   watch: 41
   forks: 172
-  updated: '2026-12-21T20:09:25Z'
+  updated: '2026-12-24T04:34:16Z'
   issues: 17
   license: MIT
   owner: Mermade
@@ -935,7 +935,7 @@
   watch: 19
   forks: 191
   updated: '2026-12-21T17:02:13Z'
-  issues: 56
+  issues: 61
   owner: OpenAPITools
   logo: 'https://avatars.githubusercontent.com/u/37325267?v=4'
   license: Apache-2.0
@@ -950,11 +950,11 @@
     given an OpenAPI Spec (v2, v3)
   language: Java
   archived: false
-  stars: 26929
+  stars: 26930
   watch: 214
-  forks: 7823
-  updated: '2026-12-23T23:15:21Z'
-  issues: 5472
+  forks: 7830
+  updated: '2026-12-24T13:48:06Z'
+  issues: 5169
   license: Apache-2.0
   owner: OpenAPITools
   logo: 'https://avatars.githubusercontent.com/u/37325267?v=4'
@@ -1107,10 +1107,10 @@
   description: "\U0001F4D8  OpenAPI/Swagger-generated API Reference Documentation"
   language: TypeScript
   archived: false
-  stars: 26077
+  stars: 26078
   watch: 293
   forks: 2412
-  updated: '2026-12-23T17:53:10Z'
+  updated: '2026-12-24T15:14:23Z'
   issues: 52
   owner: Redocly
   logo: 'https://avatars.githubusercontent.com/u/32099856?v=4'
@@ -1251,8 +1251,8 @@
   category: '?'
   archived: false
   stars: 5498
-  watch: 465
-  updated: '2026-12-16T06:09:40Z'
+  watch: 464
+  updated: '2026-12-24T09:40:07Z'
   issues: 35
   forks: 1594
   license: ''
