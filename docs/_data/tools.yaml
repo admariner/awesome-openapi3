@@ -291,7 +291,7 @@
   stars: 708
   watch: 29
   forks: 84
-  updated: '2026-12-24T10:02:36Z'
+  updated: '2026-12-25T21:49:59Z'
   issues: 31
   license: BSD-3-Clause
   owner: APIs-guru
@@ -322,11 +322,11 @@
   description: "\U0001F310 Wikipedia for Web APIs. Directory of REST API definitions in OpenAPI 2.0/3.x format"
   language: Unknown
   archived: false
-  stars: 4643
+  stars: 4644
   watch: 100
   forks: 783
-  updated: '2026-12-24T06:33:17Z'
-  issues: 4131
+  updated: '2026-12-25T01:25:39Z'
+  issues: 4180
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
   license: CC0-1.0
@@ -507,9 +507,9 @@
   language: 'C#'
   category: '?'
   archived: false
-  stars: 425
+  stars: 424
   watch: 28
-  updated: '2025-09-09T04:52:23Z'
+  updated: '2026-12-25T22:20:53Z'
   issues: 90
   forks: 150
   license: ''
@@ -950,11 +950,11 @@
     given an OpenAPI Spec (v2, v3)
   language: Java
   archived: false
-  stars: 26930
+  stars: 26934
   watch: 214
-  forks: 7830
-  updated: '2026-12-24T13:48:06Z'
-  issues: 5169
+  forks: 7834
+  updated: '2026-12-25T21:50:34Z'
+  issues: 5121
   license: Apache-2.0
   owner: OpenAPITools
   logo: 'https://avatars.githubusercontent.com/u/37325267?v=4'
@@ -1107,10 +1107,10 @@
   description: "\U0001F4D8  OpenAPI/Swagger-generated API Reference Documentation"
   language: TypeScript
   archived: false
-  stars: 26078
+  stars: 26079
   watch: 293
   forks: 2412
-  updated: '2026-12-24T15:14:23Z'
+  updated: '2026-12-25T16:24:40Z'
   issues: 52
   owner: Redocly
   logo: 'https://avatars.githubusercontent.com/u/32099856?v=4'
@@ -1181,7 +1181,7 @@
   archived: false
   stars: 262
   watch: 6
-  forks: 51
+  forks: 50
   updated: '2026-10-23T22:50:47Z'
   issues: 19
   owner: RonnyPfannschmidt
