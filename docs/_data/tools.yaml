@@ -221,7 +221,7 @@
   watch: 10
   forks: 45
   updated: '2026-12-23T01:29:22Z'
-  issues: 53
+  issues: 52
   owner: 42Crunch
   logo: 'https://avatars.githubusercontent.com/u/25365245?v=4'
   license: AGPL-3.0
@@ -292,7 +292,7 @@
   watch: 29
   forks: 84
   updated: '2026-12-25T21:49:59Z'
-  issues: 31
+  issues: 32
   license: BSD-3-Clause
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
@@ -322,11 +322,11 @@
   description: "\U0001F310 Wikipedia for Web APIs. Directory of REST API definitions in OpenAPI 2.0/3.x format"
   language: Unknown
   archived: false
-  stars: 4644
+  stars: 4649
   watch: 100
   forks: 783
-  updated: '2026-12-25T01:25:39Z'
-  issues: 4180
+  updated: '2026-12-28T19:49:39Z'
+  issues: 4255
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
   license: CC0-1.0
@@ -400,11 +400,11 @@
   language: TypeSpec
   category: '?'
   archived: false
-  stars: 4784
+  stars: 4783
   watch: 948
-  updated: '2026-12-14T12:59:59Z'
-  issues: 23
-  forks: 730
+  updated: '2026-12-28T02:14:47Z'
+  issues: 27
+  forks: 729
   license: MIT
   owner: Azure
   logo: 'https://avatars.githubusercontent.com/u/6844498?v=4'
@@ -708,9 +708,9 @@
   archived: false
   stars: 746
   watch: 13
-  forks: 121
+  forks: 120
   updated: '2026-12-23T22:27:09Z'
-  issues: 45
+  issues: 46
   license: BSD-3-Clause
   owner: Mermade
   logo: 'https://avatars.githubusercontent.com/u/15950345?v=4'
@@ -933,9 +933,9 @@
   archived: false
   stars: 1105
   watch: 19
-  forks: 191
+  forks: 192
   updated: '2026-12-21T17:02:13Z'
-  issues: 61
+  issues: 57
   owner: OpenAPITools
   logo: 'https://avatars.githubusercontent.com/u/37325267?v=4'
   license: Apache-2.0
@@ -950,11 +950,11 @@
     given an OpenAPI Spec (v2, v3)
   language: Java
   archived: false
-  stars: 26934
+  stars: 26949
   watch: 214
-  forks: 7834
-  updated: '2026-12-25T21:50:34Z'
-  issues: 5121
+  forks: 7852
+  updated: '2026-12-28T16:10:29Z'
+  issues: 5028
   license: Apache-2.0
   owner: OpenAPITools
   logo: 'https://avatars.githubusercontent.com/u/37325267?v=4'
@@ -1038,9 +1038,9 @@
   archived: false
   stars: 84
   watch: 11
-  forks: 46
+  forks: 47
   updated: '2026-12-03T15:28:17Z'
-  issues: 17
+  issues: 18
   owner: Pylons
   logo: 'https://avatars.githubusercontent.com/u/452227?v=4'
   license: MIT
@@ -1104,14 +1104,14 @@
   v3: true
   category: documentation
   name: redoc
-  description: "\U0001F4D8  OpenAPI/Swagger-generated API Reference Documentation"
+  description: "\U0001F4D8  OpenAPI/Swagger-generated API Reference Documentation with support for AsyncAPI, GraphQL, gRPC & MCP"
   language: TypeScript
   archived: false
-  stars: 26079
+  stars: 26084
   watch: 293
-  forks: 2412
-  updated: '2026-12-25T16:24:40Z'
-  issues: 52
+  forks: 2416
+  updated: '2026-12-28T22:04:46Z'
+  issues: 42
   owner: Redocly
   logo: 'https://avatars.githubusercontent.com/u/32099856?v=4'
   license: MIT
@@ -1181,7 +1181,7 @@
   archived: false
   stars: 262
   watch: 6
-  forks: 50
+  forks: 51
   updated: '2026-10-23T22:50:47Z'
   issues: 19
   owner: RonnyPfannschmidt
@@ -1250,11 +1250,11 @@
   language: 'C#'
   category: '?'
   archived: false
-  stars: 5498
+  stars: 5499
   watch: 464
-  updated: '2026-12-24T09:40:07Z'
-  issues: 35
-  forks: 1594
+  updated: '2026-12-27T20:05:12Z'
+  issues: 37
+  forks: 1596
   license: ''
   owner: ServiceStack
   logo: 'https://avatars.githubusercontent.com/u/605728?v=4'
