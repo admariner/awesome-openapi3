@@ -217,10 +217,10 @@
   v3: true
   github: 'https://github.com/42Crunch/vscode-openapi'
   archived: false
-  stars: 379
+  stars: 378
   watch: 10
   forks: 45
-  updated: '2026-12-29T01:38:12Z'
+  updated: '2026-12-31T23:38:00Z'
   issues: 52
   owner: 42Crunch
   logo: 'https://avatars.githubusercontent.com/u/25365245?v=4'
@@ -322,11 +322,11 @@
   description: "\U0001F310 Wikipedia for Web APIs. Directory of REST API definitions in OpenAPI 2.0/3.x format"
   language: Unknown
   archived: false
-  stars: 4650
+  stars: 4652
   watch: 100
   forks: 784
-  updated: '2026-12-30T14:25:25Z'
-  issues: 4307
+  updated: '2026-12-31T14:20:06Z'
+  issues: 4351
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
   license: CC0-1.0
@@ -669,11 +669,11 @@
   language: PHP
   category: '?'
   archived: false
-  stars: 1386
-  watch: 80
-  updated: '2026-12-29T16:11:37Z'
+  stars: 1385
+  watch: 79
+  updated: '2026-12-31T21:12:24Z'
   issues: 32
-  forks: 311
+  forks: 310
   owner: Luracast
   logo: 'https://avatars.githubusercontent.com/u/236217?v=4'
   downloads: 0
@@ -916,7 +916,7 @@
   stars: 51
   watch: 13
   updated: '2026-12-07T10:16:04Z'
-  issues: 9
+  issues: 10
   forks: 14
   license: MIT
   owner: Nexmo
@@ -933,9 +933,9 @@
   archived: false
   stars: 1105
   watch: 19
-  forks: 192
+  forks: 193
   updated: '2026-12-21T17:02:13Z'
-  issues: 55
+  issues: 61
   owner: OpenAPITools
   logo: 'https://avatars.githubusercontent.com/u/37325267?v=4'
   license: Apache-2.0
@@ -950,11 +950,11 @@
     given an OpenAPI Spec (v2, v3)
   language: Java
   archived: false
-  stars: 26951
-  watch: 214
-  forks: 7858
-  updated: '2026-12-30T13:01:43Z'
-  issues: 4933
+  stars: 26953
+  watch: 213
+  forks: 7857
+  updated: '2026-12-31T18:04:54Z'
+  issues: 4931
   license: Apache-2.0
   owner: OpenAPITools
   logo: 'https://avatars.githubusercontent.com/u/37325267?v=4'
@@ -1107,10 +1107,10 @@
   description: "\U0001F4D8  OpenAPI/Swagger-generated API Reference Documentation with support for AsyncAPI, GraphQL, gRPC & MCP"
   language: TypeScript
   archived: false
-  stars: 26083
+  stars: 26084
   watch: 293
-  forks: 2420
-  updated: '2026-12-30T20:05:28Z'
+  forks: 2421
+  updated: '2026-12-31T23:41:57Z'
   issues: 30
   owner: Redocly
   logo: 'https://avatars.githubusercontent.com/u/32099856?v=4'
@@ -1179,10 +1179,10 @@
   description: Resolving Swagger/OpenAPI 2.0 and 3.0 Parser
   language: Python
   archived: false
-  stars: 262
+  stars: 263
   watch: 6
   forks: 52
-  updated: '2026-10-23T22:50:47Z'
+  updated: '2026-12-31T10:27:19Z'
   issues: 20
   owner: RonnyPfannschmidt
   logo: 'https://avatars.githubusercontent.com/u/156838?v=4'
@@ -1252,9 +1252,9 @@
   archived: false
   stars: 5497
   watch: 464
-  updated: '2026-12-30T09:52:38Z'
+  updated: '2026-12-31T09:09:01Z'
   issues: 35
-  forks: 1595
+  forks: 1596
   license: ''
   owner: ServiceStack
   logo: 'https://avatars.githubusercontent.com/u/605728?v=4'
