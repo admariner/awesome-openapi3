@@ -273,8 +273,8 @@
   stars: 1209
   watch: 19
   updated: '2026-12-30T09:53:37Z'
-  issues: 66
-  forks: 171
+  issues: 67
+  forks: 172
   license: MIT
   owner: APIDevTools
   logo: 'https://avatars.githubusercontent.com/u/43750074?v=4'
@@ -326,7 +326,7 @@
   watch: 100
   forks: 784
   updated: '2026-12-31T14:20:06Z'
-  issues: 4351
+  issues: 4386
   owner: APIs-guru
   logo: 'https://avatars.githubusercontent.com/u/10975548?v=4'
   license: CC0-1.0
@@ -669,9 +669,9 @@
   language: PHP
   category: '?'
   archived: false
-  stars: 1385
+  stars: 1384
   watch: 79
-  updated: '2026-12-31T21:12:24Z'
+  updated: '2027-01-01T23:53:59Z'
   issues: 32
   forks: 310
   owner: Luracast
@@ -934,7 +934,7 @@
   stars: 1105
   watch: 19
   forks: 193
-  updated: '2026-12-21T17:02:13Z'
+  updated: '2027-01-01T23:39:07Z'
   issues: 61
   owner: OpenAPITools
   logo: 'https://avatars.githubusercontent.com/u/37325267?v=4'
@@ -950,11 +950,11 @@
     given an OpenAPI Spec (v2, v3)
   language: Java
   archived: false
-  stars: 26953
+  stars: 26956
   watch: 213
-  forks: 7857
-  updated: '2026-12-31T18:04:54Z'
-  issues: 4931
+  forks: 7855
+  updated: '2027-01-01T15:38:59Z'
+  issues: 4933
   license: Apache-2.0
   owner: OpenAPITools
   logo: 'https://avatars.githubusercontent.com/u/37325267?v=4'
@@ -1107,11 +1107,11 @@
   description: "\U0001F4D8  OpenAPI/Swagger-generated API Reference Documentation with support for AsyncAPI, GraphQL, gRPC & MCP"
   language: TypeScript
   archived: false
-  stars: 26084
+  stars: 26082
   watch: 293
   forks: 2421
-  updated: '2026-12-31T23:41:57Z'
-  issues: 30
+  updated: '2027-01-01T08:39:29Z'
+  issues: 32
   owner: Redocly
   logo: 'https://avatars.githubusercontent.com/u/32099856?v=4'
   license: MIT
